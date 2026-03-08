@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register as Service Provider</title>
+</head>
+<body>
+    <h2>Create Account</h2>
+    <form action="home.html">
+        Full Name / Company Name:<br><input type="text" name="fulltname" placeholder="Full Name / Company Name" required><br><br>
+        Age:<br><input type="date" name="dateofbirth"><br><br>
+        Email:<br><input type="email" name="email" placeholder="Email"><br><br>
+        Phone:<br><input type="tel" name="phonenumber" placeholder="Phone Number" required><br><br>
+        Password:<br><input type="password" name="password" placeholder="Password" required><br><br>
+        Service Category:
+        <select name="service">
+            <option value="plumber">Plumber</option>
+            <option value="electrician">Electrician</option>
+            <option value="cleaner">Cleaner</option>
+            <option value="tutor">Tutor</option>
+            <option value="acmaintenance">AC maintenance</option>
+            <option value="delivery">Delivery</option>
+            <option value="babysitter">Babysitter</option>
+            <option value="other">Other</option>
+        </select><br><br>
+        Description:
+        <textarea name="description" row="20" cols="30">Describe Your Service</textarea>
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>
